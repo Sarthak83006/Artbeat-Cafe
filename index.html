@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ArtBeat Cafe | Menu</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .title { font-family: 'Anton', sans-serif; letter-spacing: 0.5px; }
+  </style>
+</head>
+
+<body class="bg-[#0f172a] text-white">
+
+<!-- HERO -->
+<section class="px-5 pt-8 pb-6">
+  <h1 class="title text-4xl leading-tight">ARTBEAT<br>CAFE</h1>
+  <p class="text-sm text-slate-300 mt-2">
+    Loud Flavours · Late Nights · Good Vibes
+  </p>
+</section>
+
+<!-- HIGHLIGHT STRIP -->
+<div class="mx-5 mb-6 bg-gradient-to-r from-pink-500 to-orange-400 rounded-xl p-4">
+  <p class="font-semibold text-sm">
+    🎉 Leave a Google Review & Get 10% OFF
+  </p>
+</div>
+
+<!-- MENU GRID -->
+<section class="px-5 grid gap-5 pb-28">
+
+  <!-- ITEM -->
+  <div class="bg-slate-800 rounded-2xl overflow-hidden shadow-lg">
+    <img loading="lazy"
+      src="https://images.unsplash.com/photo-1585238342028-4bbc1a7c2a8b"
+      class="w-full h-44 object-cover"
+      alt="Nachos">
+    <div class="p-4">
+      <div class="flex justify-between items-center">
+        <h3 class="font-semibold">Cheese Loaded Nachos</h3>
+        <span class="text-pink-400 font-bold">₹280</span>
+      </div>
+      <p class="text-xs text-slate-400 mt-1">
+        Crowd favourite · Extra cheesy
+      </p>
+    </div>
+  </div>
+
+  <!-- ITEM -->
+  <div class="bg-slate-800 rounded-2xl overflow-hidden shadow-lg">
+    <img loading="lazy"
+      src="https://images.unsplash.com/photo-1548365328-8b849e6c7b1a"
+      class="w-full h-44 object-cover"
+      alt="Pizza">
+    <div class="p-4">
+      <div class="flex justify-between items-center">
+        <h3 class="font-semibold">Farm Fresh Pizza</h3>
+        <span class="text-pink-400 font-bold">₹350</span>
+      </div>
+      <p class="text-xs text-slate-400 mt-1">
+        Thin crust · Loaded toppings
+      </p>
+    </div>
+  </div>
+
+  <!-- ITEM -->
+  <div class="bg-slate-800 rounded-2xl overflow-hidden shadow-lg">
+    <img loading="lazy"
+      src="https://images.unsplash.com/photo-1511920170033-f8396924c348"
+      class="w-full h-44 object-cover"
+      alt="Coffee">
+    <div class="p-4">
+      <div class="flex justify-between items-center">
+        <h3 class="font-semibold">Iced Coffee</h3>
+        <span class="text-pink-400 font-bold">₹190</span>
+      </div>
+      <p class="text-xs text-slate-400 mt-1">
+        Best seller · Strong & smooth
+      </p>
+    </div>
+  </div>
+
+</section>
+
+<!-- STICKY ORDER BAR -->
+<div class="fixed bottom-0 left-0 right-0 bg-black/90 backdrop-blur px-5 py-4 flex gap-3">
+  <a href="https://wa.me/91XXXXXXXXXX"
+     class="flex-1 bg-green-500 text-center py-3 rounded-xl font-semibold">
+    Order on WhatsApp
+  </a>
+  <a href="#"
+     class="flex-1 bg-blue-500 text-center py-3 rounded-xl font-semibold">
+    Google Review
+  </a>
+</div>
+
+</body>
+</html>
